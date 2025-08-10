@@ -108,7 +108,7 @@ export default function Dashboard() {
                 )}
 
                 <div className="mt-3">
-                  <small className="text-muted">📌 เชื่อมโยงกับ: วิศวกรรมเครื่องกล, ยานยนต์, ระบบวิเคราะห์ IT</small>
+                  <small className="text-muted">📌 วิศวกรรมเครื่องกล, ยานยนต์, ระบบวิเคราะห์ IT</small>
                 </div>
               </div>
             </div>
@@ -181,7 +181,7 @@ export default function Dashboard() {
                 )}
 
                 <div className="mt-3">
-                  <small className="text-muted">📌 เชื่อมโยงกับ: ระบบความปลอดภัยยานยนต์, เครื่องกล, IoT Safety System</small>
+                  <small className="text-muted">📌 ระบบความปลอดภัยยานยนต์, เครื่องกล, IoT Safety System</small>
                 </div>
               </div>
             </div>
@@ -241,7 +241,7 @@ export default function Dashboard() {
                 </div>
 
                 <div className="mt-3">
-                  <small className="text-muted">📌 เชื่อมโยงกับ: วิศวกรรมยานยนต์, การผลิตยานยนต์, IT Data Logging</small>
+                  <small className="text-muted">📌 วิศวกรรมยานยนต์, การผลิตยานยนต์, IT Data Logging</small>
                 </div>
               </div>
             </div>
@@ -317,7 +317,7 @@ export default function Dashboard() {
                 </div>
 
                 <div className="mt-3">
-                  <small className="text-muted">📌 เชื่อมโยงกับ: ระบบการผลิต, IoT Sensors, Data Analytics</small>
+                  <small className="text-muted">📌 ระบบการผลิต, IoT Sensors, Data Analytics</small>
                 </div>
               </div>
             </div>
